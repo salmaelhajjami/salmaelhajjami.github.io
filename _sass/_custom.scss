@@ -1,0 +1,273 @@
+/* Portfolio refinements in the established CV palette. */
+:root {
+  --brand-ink: #1b1b1b;
+  --brand-burgundy: #a51f3b;
+  --brand-rose: #e8b6c0;
+  --brand-gray: #f1f1f1;
+  --brand-line: #dedede;
+}
+
+body {
+  color: #292929;
+  background: #fff;
+}
+
+a {
+  color: var(--brand-burgundy);
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  color: #78172b;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--brand-burgundy);
+  outline-offset: 3px;
+}
+
+.masthead {
+  background: var(--brand-ink);
+  border-bottom: 4px solid var(--brand-burgundy);
+}
+
+.masthead__inner-wrap {
+  padding-top: 0.7em;
+  padding-bottom: 0.7em;
+}
+
+.greedy-nav {
+  background: transparent;
+}
+
+.greedy-nav a,
+.greedy-nav .greedy-nav__toggle {
+  color: #fff;
+}
+
+.greedy-nav a:hover {
+  color: var(--brand-rose);
+}
+
+.greedy-nav .visible-links a::before {
+  background: var(--brand-burgundy);
+}
+
+.greedy-nav .hidden-links {
+  background: var(--brand-ink);
+  border-color: var(--brand-burgundy);
+}
+
+.greedy-nav .hidden-links a {
+  color: #fff;
+}
+
+.page__title {
+  color: var(--brand-ink);
+  padding-bottom: 0.35em;
+  border-bottom: 3px solid var(--brand-burgundy);
+}
+
+.page__content h2 {
+  color: var(--brand-burgundy);
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid var(--brand-line);
+}
+
+.page__content h3 {
+  color: var(--brand-ink);
+}
+
+.sidebar {
+  padding: 1rem;
+  background: var(--brand-gray);
+  border-top: 4px solid var(--brand-burgundy);
+}
+
+.author__avatar img {
+  border: 3px solid #fff;
+  box-shadow: 0 2px 12px rgba(27, 27, 27, 0.12);
+}
+
+.author__name {
+  color: var(--brand-ink);
+}
+
+.author__bio {
+  color: #383838;
+  font-size: 0.95em;
+}
+
+.home-hero {
+  margin: 0 0 2em;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  color: #fff;
+  background: var(--brand-ink);
+  border-bottom: 6px solid var(--brand-burgundy);
+}
+
+.home-hero__eyebrow {
+  margin: 0 0 0.8em;
+  color: var(--brand-rose);
+  font-size: 0.9em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.home-hero h2 {
+  margin: 0;
+  color: #fff;
+  border: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.1;
+}
+
+.home-hero__role {
+  margin: 0.55em 0 0.6em;
+  color: var(--brand-rose);
+  font-size: 1.2em;
+  font-weight: 600;
+}
+
+.home-hero__summary {
+  max-width: 48rem;
+  margin-bottom: 1.2em;
+  color: #f4f4f4;
+  font-size: 1.05em;
+}
+
+.home-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7em;
+}
+
+.home-hero .btn {
+  margin: 0;
+  padding: 0.65em 1em;
+  border: 1px solid #fff;
+  border-radius: 3px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.home-hero .btn--primary {
+  color: #fff;
+  background: var(--brand-burgundy);
+  border-color: var(--brand-burgundy);
+}
+
+.home-hero .btn--light {
+  color: var(--brand-ink);
+  background: #fff;
+}
+
+.home-hero .btn--outline {
+  color: #fff;
+  background: transparent;
+}
+
+.home-hero .btn:hover {
+  color: var(--brand-ink);
+  background: #fff;
+  border-color: #fff;
+}
+
+.home-section {
+  margin: 2em 0;
+}
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1em;
+  margin: 1.2em 0 2em;
+}
+
+.research-card {
+  padding: 1.1em;
+  background: #f7f7f7;
+  border: 1px solid var(--brand-line);
+  border-top: 3px solid var(--brand-burgundy);
+}
+
+.research-card h3 {
+  margin-top: 0;
+}
+
+.research-card p {
+  margin-bottom: 0;
+}
+
+.highlight-panel,
+.cv-intro,
+.publications-intro,
+.teaching-intro {
+  padding: 1em 1.2em;
+  background: var(--brand-gray);
+  border-left: 4px solid var(--brand-burgundy);
+}
+
+.highlight-panel {
+  margin: 2em 0;
+}
+
+.highlight-panel h2 {
+  margin-top: 0;
+}
+
+.archive__item {
+  margin-bottom: 1.1em;
+  padding: 1.1em 1.2em;
+  background: #fff;
+  border: 1px solid var(--brand-line);
+  border-left: 4px solid var(--brand-burgundy);
+  border-radius: 2px;
+  box-shadow: 0 2px 8px rgba(27, 27, 27, 0.04);
+}
+
+.archive__item-title {
+  font-size: 1.15em;
+}
+
+.archive__item-title a {
+  color: var(--brand-ink);
+  text-decoration: none;
+}
+
+.archive__item-title a:hover {
+  color: var(--brand-burgundy);
+}
+
+.archive__item p {
+  margin-bottom: 0.55em;
+}
+
+.archive__item-excerpt,
+.page__meta {
+  color: #505050;
+  font-size: 0.9em;
+}
+
+@media (max-width: 768px) {
+  .masthead__inner-wrap {
+    padding-right: 0.8em;
+    padding-left: 0.8em;
+  }
+
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-hero {
+    padding: 1.4rem;
+  }
+
+  .archive__item {
+    padding: 1em;
+  }
+}
