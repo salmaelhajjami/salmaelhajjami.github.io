@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Pr Salma EL HAJJAMI"
+title                    : "Dr. Salma El Hajjami"
 title_separator          : "-"
-name                     : "Pr Salma EL HAJJAMI"
-description              : "Assistant Professor and Researcher at the Faculty of science, University of Ibn Zohr, Morocco"
+name                     : "Dr. Salma El Hajjami"
+description              : "Dr. Salma El Hajjami, Associate Professor of Computer Science at Ibn Zohr University (Agadir): machine learning, fraud and anomaly detection, big data, AI security."
 url                      : "https://salmaelhajjami.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  :  # the subpath of your site, e.g. "/blog"
 repository               : "salmaelhajjami/salmaelhajjami.github.io"
@@ -80,16 +80,16 @@ analytics:
 
 # Site Author
 author:
-  name             : "Salma EL HAJJAMI"
+  name             : "Dr. Salma El Hajjami"
   avatar           : "salma-profile.jpg"
   bio              : "Associate Professor of Computer Science"
   location         : "Agadir, Morocco"
   employer         : "Ibn Zohr University"
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  googlescholar    : "https://scholar.google.com/citations?user=YqXKkgIAAAAJ&hl=fr&oi=ao"
-  email            : "s.elhajjami@uiz.ac.ma, salma.elhajjami@usmba.ac.ma" 
+  googlescholar    : "https://scholar.google.com/citations?user=YqXKkgIAAAAJ"
+  email            : "s.elhajjami@uiz.ac.ma"
   researchgate     : "https://www.researchgate.net/profile/Salma-El-Hajjami"
-  uri              : "https://www.uiz.ac.ma/"
+  uri              :
   bitbucket        :
   codepen          : 
   dribbble         : 
