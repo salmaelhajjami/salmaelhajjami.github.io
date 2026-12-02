@@ -16,7 +16,7 @@ redirect_from:
   <div class="home-hero__actions">
     <a class="btn btn--primary" href="{{ base_path }}/publications/">Publications</a>
     <a class="btn btn--light" href="{{ base_path }}/cv/">Academic CV</a>
-    <a class="btn btn--outline" href="{{ base_path }}/contact/>Contact</a>
+    <a class="btn btn--outline" href="{{ base_path }}/contact/">Contact</a>
   </div>
 </section>
 
