@@ -81,7 +81,7 @@ analytics:
 # Site Author
 author:
   name             : "Salma EL HAJJAMI"
-  avatar           : "Moi.jpg"
+  avatar           : "salma-profile.jpg"
   bio              : "Associate Professor of Computer Science"
   location         : "Agadir, Morocco"
   employer         : "Ibn Zohr University"
@@ -94,7 +94,7 @@ author:
   codepen          : 
   dribbble         : 
   flickr           :
-  facebook         : "100011386925240"
+  facebook         :
   foursquare       :
   github           : "salmaelhajjami"
   google_plus      : 
