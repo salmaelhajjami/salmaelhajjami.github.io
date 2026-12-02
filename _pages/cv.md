@@ -42,11 +42,13 @@ My part-time teaching has also included web technologies and UML at ENSA in Fez;
 ## Editorial and scientific service
 
 - Co-editor of six edited volumes published in 2024–2025 on AI security, AI and big data, digital health, cognitive machine intelligence, future communication systems, and AI startups.
-- Reviewer for MDPI and Elsevier journals, and contributor to conference organization, chairing, and technical program committees.
+- Reviewer for MDPI and Elsevier journals.
+- **General Chair**, C2SA’24 (1st International Conference on Computing Systems and Smart Applications), Agadir, Morocco, June 7–8, 2024.
+- **Organizing Committee Member**, ICACTCE’24 and ICDTA’24.
 
 ## Selected publications
 
-Browse recent journal articles, conference papers, edited volumes, and book chapters below. For a broader publication record, see [Google Scholar](https://scholar.google.com/citations?user=YqXKkgIAAAAJ&hl=fr&oi=ao).
+Browse recent journal articles, conference papers, edited volumes, and book chapters below. For a broader publication record, see [Google Scholar](https://scholar.google.com/citations?user=YqXKkgIAAAAJ).
 
 <ul>{% for post in site.publications reversed %}
   {% include archive-single-cv.html %}

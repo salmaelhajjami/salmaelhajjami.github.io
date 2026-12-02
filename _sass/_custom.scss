@@ -280,3 +280,22 @@ button:focus-visible {
     padding: 1em;
   }
 }
+
+
+/* Keep the full author name on one line in the profile sidebar. */
+.sidebar .author__name {
+  white-space: nowrap;
+  letter-spacing: -0.035em;
+}
+
+@media (max-width: 63.99em) {
+  .sidebar .author__name {
+    font-size: clamp(1.15rem, 4.2vw, 1.4rem);
+  }
+}
+
+@media (min-width: 64em) {
+  .sidebar .author__name {
+    font-size: clamp(0.8rem, 1vw, 0.9rem);
+  }
+}
