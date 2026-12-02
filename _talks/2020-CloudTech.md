@@ -1,8 +1,10 @@
 ---
-title: "Machine learning for anomaly detection. performance study considering anomaly distribution in an imbalanced dataset"
+title: "Machine learning for anomaly detection. Performance study considering anomaly distribution in an imbalanced dataset"
 collection: talks
 type: "Talk"
-permalink: /talks/2020-ClouTech
+permalink: /talks/2020-CloudTech
+redirect_from:
+  - /talks/2020-ClouTech
 venue: "International Conference on Cloud Computing  and Artificial Intelligence: Technologies and Applications (CloudTech’20)"
 date: 2020-11-26
 location: "Marrakesh, Morocco"
