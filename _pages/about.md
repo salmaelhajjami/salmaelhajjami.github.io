@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "About"
-excerpt: "Dr. Salma EL HAJJAMI, Associate Professor of Computer Science at Ibn Zohr University."
+excerpt: "Dr. Salma El Hajjami, Associate Professor of Computer Science at Ibn Zohr University (Agadir): machine learning, fraud and anomaly detection, big data, AI security."
 author_profile: true
 redirect_from:
   - /about/
@@ -10,15 +10,13 @@ redirect_from:
 
 {% include base_path %}
 
-<section class="home-hero" aria-labelledby="home-hero-title">
+<section class="home-hero" aria-label="Introduction">
   <p class="home-hero__eyebrow">Faculty of Sciences · Ibn Zohr University · Agadir, Morocco</p>
-  <h2 id="home-hero-title">Dr. Salma EL HAJJAMI</h2>
-  <p class="home-hero__role">Associate Professor of Computer Science</p>
   <p class="home-hero__summary">I develop data-driven methods for fraud and anomaly detection, with a focus on imbalanced data, big data analytics, and intelligent applications.</p>
   <div class="home-hero__actions">
     <a class="btn btn--primary" href="{{ base_path }}/publications/">Publications</a>
     <a class="btn btn--light" href="{{ base_path }}/cv/">Academic CV</a>
-    <a class="btn btn--outline" href="{{ base_path }}/markdown/">Contact</a>
+    <a class="btn btn--outline" href="{{ base_path }}/contact/>Contact</a>
   </div>
 </section>
 
@@ -43,7 +41,18 @@ redirect_from:
 
 <section class="home-section">
   <h2>Academic leadership and teaching</h2>
-  <p>I have been an Associate Professor in the Department of Computer Science at Ibn Zohr University since 2021. Since 2024, I have coordinated the Master’s Program in Software Engineering at the Faculty of Sciences in Agadir. My teaching covers algorithms, software development, databases, data science, and artificial intelligence.</p>
+  <p>I have been an Associate Professor in the Department of Computer Science at Ibn Zohr University since 2021. Since 2024, I have coordinated the Master’s Program in Software Engineering at the Faculty of Sciences in Agadir. My teaching covers algorithms, software development, databases, data science, and artificial intelligence. See the <a href="{{ base_path }}/teaching/">Teaching page</a> for course details.</p>
+</section>
+
+<section class="home-section">
+  <h2>Latest news</h2>
+  <ul>
+    <li><strong>2025:</strong> Co-edited <a href="{{ base_path }}/publication/2025-Book01">Artificial General Intelligence (AGI) Security: Smart Applications and Sustainable Technologies</a> (Springer), <a href="{{ base_path }}/publication/2025-Book02">Smart Applications of Artificial Intelligence and Big Data</a> (CRC Press), and <a href="{{ base_path }}/publication/2025-Book03">AIoT Innovations in Digital Health: Emerging Trends, Challenges, and Solutions</a> (CRC Press).</li>
+    <li><strong>2025:</strong> Published “<a href="{{ base_path }}/publication/2025-Journal01">SMOTE-OSBNR: An Effective Approach for Imbalanced Credit Card Fraud Detection</a>” in <em>IEEE Access</em>.</li>
+    <li><strong>2024:</strong> General Chair of C2SA’24, the 1st International Conference on Computing Systems and Smart Applications, held in Agadir on June 7–8, 2024.</li>
+    <li><strong>2024:</strong> Organizing Committee Member for ICACTCE’24 and ICDTA’24.</li>
+  </ul>
+  <p><a href="https://scholar.google.com/citations?user=YqXKkgIAAAAJ">Google Scholar: 237 citations, h-index 7, i10-index 6</a></p>
 </section>
 
 <section class="highlight-panel">
